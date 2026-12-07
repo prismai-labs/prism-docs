@@ -1,50 +1,42 @@
-# Prism AI Labs documentation
+# Prism AI Labs Documentation
 
-This repository is the cross-project documentation index for the Prism AI Labs GitHub organization. It points to maintained project documentation rather than duplicating product manuals.
+**Central documentation index and navigation map for Prism AI Labs projects.**
 
-## Start with the main product
+This repository links directly to maintained guides, specifications, and release notes across the `prismai-labs` organization rather than duplicating product manuals.
 
-[Prism AI](https://github.com/prismai-labs/Prism-Ai) is a Windows-first research and writing workspace for Markdown and LaTeX.
+[Prism AI](https://github.com/prismai-labs/Prism-Ai) · [Prism Zero](https://github.com/prismai-labs/prism-zero) · [Prism Git Panic](https://github.com/prismai-labs/prism-git-panic) · [Prism SDK](https://github.com/prismai-labs/prism-sdk)
 
-- [Product overview and installation](https://github.com/prismai-labs/Prism-Ai#readme)
-- [User handbook](https://github.com/prismai-labs/Prism-Ai/tree/Main/docs)
-- [Windows installation](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/installation.md)
-- [Browser workspace guide](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/browser-demo.md)
-- [Local models and Ollama](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/local-models.md)
-- [Release notes](https://github.com/prismai-labs/Prism-Ai/tree/Main/docs/releases)
+---
+
+## Core Product: Prism AI
+
+[Prism AI](https://github.com/prismai-labs/Prism-Ai) is a Windows-first research and writing workspace for Markdown, LaTeX, Prism Chat, and Prism Studio with local Ollama and cloud AI support.
+
+- [Repository & Overview](https://github.com/prismai-labs/Prism-Ai#readme)
+- [Browser Workspace](https://prismai-labs.github.io/Prism-Ai/)
+- [Documentation Folder](https://github.com/prismai-labs/Prism-Ai/tree/Main/docs)
+- [Windows Installation](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/installation.md)
+- [Browser Demo Guide](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/browser-demo.md)
+- [Local Models & Ollama](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/local-models.md)
+- [Release Notes](https://github.com/prismai-labs/Prism-Ai/tree/Main/docs/releases)
 - [Roadmap](https://github.com/prismai-labs/Prism-Ai/blob/Main/project/ROADMAP.md)
-- [Security policy](https://github.com/prismai-labs/Prism-Ai/blob/Main/SECURITY.md)
+- [Security Policy](https://github.com/prismai-labs/Prism-Ai/blob/Main/SECURITY.md)
 
-The current browser workspace is published at [prismai-labs.github.io/Prism-Ai](https://prismai-labs.github.io/Prism-Ai/).
+## Organization Projects
 
-## Other projects
-
-| Repository | Purpose | Documentation |
+| Repository | Role | Key Links |
 | --- | --- | --- |
-| [Prism Zero](https://github.com/prismai-labs/prism-zero) | Offline-first Python toolkit for candidate generation, explicit verification, and dataset curation | [README](https://github.com/prismai-labs/prism-zero#readme) · [Validation](https://github.com/prismai-labs/prism-zero/blob/main/VALIDATION.md) |
-| [Prism SDK](https://github.com/prismai-labs/prism-sdk) | Early-stage TypeScript client helper | [README](https://github.com/prismai-labs/prism-sdk#readme) |
-| [Prism MCP Server](https://github.com/prismai-labs/prism-mcp-server) | Private experimental TypeScript MCP scaffold | Private repository |
-| [Prism prototype](https://github.com/prismai-labs/prism) | Separate private web-application prototype | Private repository |
-| [TypeScript starter](https://github.com/prismai-labs/prism-ai-typescript-starter) | Preserved starter scaffold, separate from the Windows product | [README](https://github.com/prismai-labs/prism-ai-typescript-starter#readme) |
+| [Prism-Ai](https://github.com/prismai-labs/Prism-Ai) | Flagship Windows research and writing workspace | [README](https://github.com/prismai-labs/Prism-Ai#readme) · [Live App](https://prismai-labs.github.io/Prism-Ai/) |
+| [prism-zero](https://github.com/prismai-labs/prism-zero) | Offline-first Python pipeline for rule verification and LoRA data curation | [README](https://github.com/prismai-labs/prism-zero#readme) · [Validation](https://github.com/prismai-labs/prism-zero/blob/main/VALIDATION.md) |
+| [prism-git-panic](https://github.com/prismai-labs/prism-git-panic) | Read-only-first Rust CLI for local Git reflog commit recovery | [README](https://github.com/prismai-labs/prism-git-panic#readme) · [Guide](https://github.com/prismai-labs/prism-git-panic/blob/main/docs/guide.md) |
+| [pr](https://github.com/prismai-labs/pr) | React + Vite browser workspace and GitHub Pages demo | [README](https://github.com/prismai-labs/pr#readme) · [Demo](https://prismai-labs.github.io/pr/) |
+| [prism-sdk](https://github.com/prismai-labs/prism-sdk) | Early-stage TypeScript endpoint helper (`0.1.0`) | [README](https://github.com/prismai-labs/prism-sdk#readme) |
+| [prism-ai-typescript-starter](https://github.com/prismai-labs/prism-ai-typescript-starter) | Preserved TypeScript starter scaffold | [README](https://github.com/prismai-labs/prism-ai-typescript-starter#readme) |
 
-## Project maturity
+## Community & Policies
 
-Prism AI is the main Windows product. Prism Zero is an experimental offline toolkit. The SDK, MCP server, and docs workspace are early-stage supporting components. The private web prototype is separate from the Windows product. Do not treat scaffolds or experimental components as hosted production services.
-
-## Contributing and support
-
-- [Organization contribution guide](https://github.com/prismai-labs/.github/blob/main/CONTRIBUTING.md)
+- [Contributing Guide](https://github.com/prismai-labs/.github/blob/main/CONTRIBUTING.md)
 - [Code of Conduct](https://github.com/prismai-labs/.github/blob/main/CODE_OF_CONDUCT.md)
-- [Organization security policy](https://github.com/prismai-labs/.github/blob/main/SECURITY.md)
-- [Prism AI issues](https://github.com/prismai-labs/Prism-Ai/issues)
-- [Prism Zero issues](https://github.com/prismai-labs/prism-zero/issues)
+- [Security Policy](https://github.com/prismai-labs/.github/blob/main/SECURITY.md)
 
-For security reports, use each repository's private reporting process where enabled. Never include credentials, API keys, or private user data in public issues.
-
-## Documentation principles
-
-- Keep product-specific instructions next to the code or release they describe.
-- Distinguish tested behavior from planned or experimental work.
-- State the affected version when instructions are release-specific.
-- Preserve historical release notes as historical records.
-- Verify third-party claims and citations independently.
+Keep version-specific instructions next to the matching code or release, and never post API keys or private credentials in public issues.
