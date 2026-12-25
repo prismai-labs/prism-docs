@@ -1,5 +1,10 @@
 # Prism AI Labs Documentation
 
+<p align="center">
+  <img src="docs/branding/hero-dark.svg#gh-dark-mode-only" alt="Prism Docs — Find the right project reference." width="100%">
+  <img src="docs/branding/hero-light.svg#gh-light-mode-only" alt="Prism Docs — Find the right project reference." width="100%">
+</p>
+
 **Central documentation index and navigation map for Prism AI Labs projects.**
 
 This repository links directly to maintained guides, specifications, and release notes across the `prismai-labs` organization rather than duplicating product manuals.
@@ -7,6 +12,8 @@ This repository links directly to maintained guides, specifications, and release
 [Prism AI](https://github.com/prismai-labs/Prism-Ai) · [Prism Zero](https://github.com/prismai-labs/prism-zero) · [Prism Git Panic](https://github.com/prismai-labs/prism-git-panic) · [Prism SDK](https://github.com/prismai-labs/prism-sdk)
 
 ---
+
+[Product](#core-product-prism-ai) · [Projects](#organization-projects) · [Community](#community--policies) · [Artwork](docs/branding/README.md)
 
 ## Core Product: Prism AI
 
@@ -40,3 +47,4 @@ This repository links directly to maintained guides, specifications, and release
 - [Security Policy](https://github.com/prismai-labs/.github/blob/main/SECURITY.md)
 
 Keep version-specific instructions next to the matching code or release, and never post API keys or private credentials in public issues.
+
