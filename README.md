@@ -1,5 +1,17 @@
 # Prism AI Labs Documentation
 
+## Find a guide
+
+| If you want to | Start here |
+| --- | --- |
+| Install the Windows apps | [Windows installation](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/installation.md) |
+| Complete a first session | [First session](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/first-session.md) |
+| Explore a browser preview | [Browser demo guide](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/browser-demo.md) |
+| Configure local inference | [Ollama guide](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/local-models.md) |
+| Write a paper or presentation | [LaTeX workflow](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/latex-workflow.md) |
+
+This index links to the maintained source of each guide. Browser previews and desktop releases have different capabilities.
+
 **Central documentation index and navigation map for Prism AI Labs projects.**
 
 This repository links directly to maintained guides, specifications, and release notes across the `prismai-labs` organization rather than duplicating product manuals.
@@ -31,7 +43,6 @@ This repository links directly to maintained guides, specifications, and release
 | [prism-git-panic](https://github.com/prismai-labs/prism-git-panic) | Read-only-first Rust CLI for local Git reflog commit recovery | [README](https://github.com/prismai-labs/prism-git-panic#readme) · [Guide](https://github.com/prismai-labs/prism-git-panic/blob/main/docs/guide.md) |
 | [pr](https://github.com/prismai-labs/pr) | React + Vite browser workspace and GitHub Pages demo | [README](https://github.com/prismai-labs/pr#readme) · [Demo](https://prismai-labs.github.io/pr/) |
 | [prism-sdk](https://github.com/prismai-labs/prism-sdk) | Early-stage TypeScript endpoint helper (`0.1.0`) | [README](https://github.com/prismai-labs/prism-sdk#readme) |
-| [prism-ai-typescript-starter](https://github.com/prismai-labs/prism-ai-typescript-starter) | Preserved TypeScript starter scaffold | [README](https://github.com/prismai-labs/prism-ai-typescript-starter#readme) |
 
 ## Community & Policies
 
