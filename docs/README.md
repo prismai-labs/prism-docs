@@ -1,14 +1,14 @@
 # Documentation directory
 
-This directory is reserved for cross-project architecture notes, decision records, and shared developer guidance.
+**Cross-project reference planning.** Keep product setup and behavior in the repository that owns them. Add an index entry when a maintained page has a clear owner.
 
-## Canonical product references
+## Canonical references
 
-- Main Windows product: [Prism AI handbook](https://github.com/prismai-labs/Prism-Ai/tree/Main/docs)
-- Offline research toolkit: [Prism Zero validation](https://github.com/prismai-labs/prism-zero/blob/main/VALIDATION.md)
-- SDK: [Prism SDK README](https://github.com/prismai-labs/prism-sdk#readme)
-
-Product installation, limitations, security, and release-specific instructions remain in their source repositories to avoid stale duplicated instructions.
+| Project | Reference |
+| --- | --- |
+| Prism AI | [Windows handbook](https://github.com/prismai-labs/Prism-Ai/tree/Main/docs) |
+| Prism Zero | [Validation record](https://github.com/prismai-labs/prism-zero/blob/main/VALIDATION.md) |
+| Prism SDK | [Usage and scope](https://github.com/prismai-labs/prism-sdk#usage-example) |
 
 ## Planned documentation structure
 

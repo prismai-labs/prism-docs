@@ -1,48 +1,30 @@
 # Prism AI Labs Documentation
 
-## Find a guide
+**Find the maintained guide for each Prism project.** This repository is the cross-project index. Installation, release details and examples live with the project that owns them.
 
-| If you want to | Start here |
+## Start by task
+
+| I want to… | Guide |
 | --- | --- |
-| Install the Windows apps | [Windows installation](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/installation.md) |
-| Complete a first session | [First session](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/first-session.md) |
-| Explore a browser preview | [Browser demo guide](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/browser-demo.md) |
-| Configure local inference | [Ollama guide](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/local-models.md) |
-| Write a paper or presentation | [LaTeX workflow](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/latex-workflow.md) |
+| Install Prism AI on Windows | [Installation](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/installation.md) |
+| Complete a first research session | [First session](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/first-session.md) |
+| Explore the browser workspace | [Browser guide](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/browser-demo.md) |
+| Write a LaTeX document | [LaTeX workflow](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/latex-workflow.md) |
+| Use a local model | [Ollama guide](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/local-models.md) |
 
-This index links to the maintained source of each guide. Browser previews and desktop releases have different capabilities.
+## Project map
 
-**Central documentation index and navigation map for Prism AI Labs projects.**
+| Project | Documentation entry |
+| --- | --- |
+| [Prism AI](https://github.com/prismai-labs/Prism-Ai) | [Windows handbook](https://github.com/prismai-labs/Prism-Ai/tree/Main/docs) |
+| [Prism Zero](https://github.com/prismai-labs/prism-zero) | [Validation record](https://github.com/prismai-labs/prism-zero/blob/main/VALIDATION.md) |
+| [Prism Git Panic](https://github.com/prismai-labs/prism-git-panic) | [User guide](https://github.com/prismai-labs/prism-git-panic/blob/main/docs/guide.md) |
+| [Prism SDK](https://github.com/prismai-labs/prism-sdk) | [Usage example](https://github.com/prismai-labs/prism-sdk#usage-example) |
+| [Prism Web Workspace](https://github.com/prismai-labs/pr) | [Browser demo](https://prismai-labs.github.io/pr/) |
 
-This repository links directly to maintained guides, specifications, and release notes across the `prismai-labs` organization rather than duplicating product manuals.
+## Maintain this index
 
-[Prism AI](https://github.com/prismai-labs/Prism-Ai) · [Prism Zero](https://github.com/prismai-labs/prism-zero) · [Prism Git Panic](https://github.com/prismai-labs/prism-git-panic) · [Prism SDK](https://github.com/prismai-labs/prism-sdk)
-
----
-
-## Core Product: Prism AI
-
-[Prism AI](https://github.com/prismai-labs/Prism-Ai) is a Windows-first research and writing workspace for Markdown, LaTeX, Prism Chat, and Prism Studio with local Ollama and cloud AI support.
-
-- [Repository & Overview](https://github.com/prismai-labs/Prism-Ai#readme)
-- [Browser Workspace](https://prismai-labs.github.io/Prism-Ai/)
-- [Documentation Folder](https://github.com/prismai-labs/Prism-Ai/tree/Main/docs)
-- [Windows Installation](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/installation.md)
-- [Browser Demo Guide](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/browser-demo.md)
-- [Local Models & Ollama](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/local-models.md)
-- [Release Notes](https://github.com/prismai-labs/Prism-Ai/tree/Main/docs/releases)
-- [Roadmap](https://github.com/prismai-labs/Prism-Ai/blob/Main/project/ROADMAP.md)
-- [Security Policy](https://github.com/prismai-labs/Prism-Ai/blob/Main/SECURITY.md)
-
-## Organization Projects
-
-| Repository | Role | Key Links |
-| --- | --- | --- |
-| [Prism-Ai](https://github.com/prismai-labs/Prism-Ai) | Flagship Windows research and writing workspace | [README](https://github.com/prismai-labs/Prism-Ai#readme) · [Live App](https://prismai-labs.github.io/Prism-Ai/) |
-| [prism-zero](https://github.com/prismai-labs/prism-zero) | Offline-first Python pipeline for rule verification and LoRA data curation | [README](https://github.com/prismai-labs/prism-zero#readme) · [Validation](https://github.com/prismai-labs/prism-zero/blob/main/VALIDATION.md) |
-| [prism-git-panic](https://github.com/prismai-labs/prism-git-panic) | Read-only-first Rust CLI for local Git reflog commit recovery | [README](https://github.com/prismai-labs/prism-git-panic#readme) · [Guide](https://github.com/prismai-labs/prism-git-panic/blob/main/docs/guide.md) |
-| [pr](https://github.com/prismai-labs/pr) | React + Vite browser workspace and GitHub Pages demo | [README](https://github.com/prismai-labs/pr#readme) · [Demo](https://prismai-labs.github.io/pr/) |
-| [prism-sdk](https://github.com/prismai-labs/prism-sdk) | Early-stage TypeScript endpoint helper (`0.1.0`) | [README](https://github.com/prismai-labs/prism-sdk#readme) |
+Correct product behavior in its source repository. Add a link here when it helps readers choose a maintained guide. [Contribution guide](CONTRIBUTING.md) · [Documentation directory](docs/README.md)
 
 ## Community & Policies
 
